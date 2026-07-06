@@ -1,0 +1,4 @@
+interface:
+  display_name: "CRO Page Audit"
+  short_description: "Estimate CRO and find page optimizations"
+  default_prompt: "Use $cro-page-audit to estimate likely conversion rate for this page and identify the highest-impact optimizations."
